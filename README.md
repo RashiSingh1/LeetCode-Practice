@@ -137,6 +137,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0231-power-of-two](https://github.com/RashiSingh1/LeetCode-Practice/tree/master/0231-power-of-two) |
 | [0263-ugly-number](https://github.com/RashiSingh1/LeetCode-Practice/tree/master/0263-ugly-number) |
 | [0292-nim-game](https://github.com/RashiSingh1/LeetCode-Practice/tree/master/0292-nim-game) |
+| [0319-bulb-switcher](https://github.com/RashiSingh1/LeetCode-Practice/tree/master/0319-bulb-switcher) |
 | [0326-power-of-three](https://github.com/RashiSingh1/LeetCode-Practice/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/RashiSingh1/LeetCode-Practice/tree/master/0342-power-of-four) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/RashiSingh1/LeetCode-Practice/tree/master/0453-minimum-moves-to-equal-array-elements) |
@@ -439,6 +440,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/RashiSingh1/LeetCode-Practice/tree/master/0292-nim-game) |
+| [0319-bulb-switcher](https://github.com/RashiSingh1/LeetCode-Practice/tree/master/0319-bulb-switcher) |
 | [2396-strictly-palindromic-number](https://github.com/RashiSingh1/LeetCode-Practice/tree/master/2396-strictly-palindromic-number) |
 ## Impartial Game
 |  |
