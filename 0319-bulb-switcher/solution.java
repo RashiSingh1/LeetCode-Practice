@@ -3,8 +3,8 @@ class Solution {
 
         // approach 1 
 
-         double res = Math.sqrt(n);
-        return  (int) res;
+         double ans = Math.sqrt(n);
+        return  (int) ans;
 
         // appoach 2 
         // int low = 0, high =n, ans  = 0; 
