@@ -267,6 +267,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/RashiSingh1/LeetCode-Practice/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3731-find-missing-elements](https://github.com/RashiSingh1/LeetCode-Practice/tree/master/3731-find-missing-elements) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/RashiSingh1/LeetCode-Practice/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3913-sort-vowels-by-frequency](https://github.com/RashiSingh1/LeetCode-Practice/tree/master/3913-sort-vowels-by-frequency) |
 ## Simulation
 |  |
 | ------- |
@@ -356,6 +357,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/RashiSingh1/LeetCode-Practice/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3794-reverse-string-prefix](https://github.com/RashiSingh1/LeetCode-Practice/tree/master/3794-reverse-string-prefix) |
 | [3884-first-matching-character-from-both-ends](https://github.com/RashiSingh1/LeetCode-Practice/tree/master/3884-first-matching-character-from-both-ends) |
+| [3913-sort-vowels-by-frequency](https://github.com/RashiSingh1/LeetCode-Practice/tree/master/3913-sort-vowels-by-frequency) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -400,6 +402,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2148-count-elements-with-strictly-smaller-and-greater-elements](https://github.com/RashiSingh1/LeetCode-Practice/tree/master/2148-count-elements-with-strictly-smaller-and-greater-elements) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/RashiSingh1/LeetCode-Practice/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/RashiSingh1/LeetCode-Practice/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3913-sort-vowels-by-frequency](https://github.com/RashiSingh1/LeetCode-Practice/tree/master/3913-sort-vowels-by-frequency) |
 ## Recursion
 |  |
 | ------- |
