@@ -1,5 +1,3 @@
-import java.util.*;
-
 public class Solution {
     public String sortVowels(String s) {
         int[] freq = new int[256];
@@ -33,4 +31,3 @@ public class Solution {
         return new String(result);
     }
 }
-
