@@ -1,15 +1,16 @@
 class Solution {
     public int[] arrayChange(int[] nums, int[][] opers) {
-        for(int i=0;i<opers.length;i++){
-            int oldVal = opers[i][0];
-            int newVal = opers[i][1];
-            for(int j=0;j<nums.length;j++){
-                if(nums[j]==oldVal){
-                    nums[j] = newVal;
-                    break;
-                }
-            }
+        HashMap<Integer, Integer> map = new HashMap<>();
+        for(int i = 0; i < nums.length; i++){
+            map.put(nums[i], i);
+        }
+        for(int i = 0; i < opers.length; i++){
+            int oldVal = opers[i][0], newVal = opers[i][1], index = map.get(oldVal);
+            nums[index] = newVal;
+            map.remove(oldVal);
+            map.put(newVal, index);
         }
         return nums;
     }
 }
+
